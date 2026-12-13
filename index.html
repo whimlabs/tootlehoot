@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tootlehoot — Phonics, math &amp; drawing play for ages 4–12</title>
+<meta name="description" content="Tootlehoot is a calm, playful learning app for kids ages 4–12: phonics, math and drawing across three learning islands. Zero ads, no data collected. iPhone &amp; iPad.">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://whimlabs.github.io/tootlehoot/">
+<meta name="apple-itunes-app" content="app-id=6837926262">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tootlehoot">
+<meta property="og:title" content="Tootlehoot — Phonics, math &amp; drawing play">
+<meta property="og:description" content="Screen time kids love. Learning parents trust. Phonics, math and drawing for ages 4–12 with zero ads and no data collected.">
+<meta property="og:image" content="https://whimlabs.github.io/tootlehoot/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://whimlabs.github.io/tootlehoot/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tootlehoot — Phonics, math &amp; drawing play">
+<meta name="twitter:description" content="Screen time kids love. Learning parents trust. Ages 4–12 · iPhone &amp; iPad.">
+<meta name="twitter:image" content="https://whimlabs.github.io/tootlehoot/assets/og-image.png">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";src:url("assets/fonts/fraunces.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url("assets/fonts/nunito.woff2") format("woff2");font-weight:200 1000;font-display:swap}
+:root{
+  --cream:#FFF7EA; --cream2:#FFEFD8; --ink:#2B2140; --ink2:#5B5070; --purple:#6B4BC2; --purple-d:#4F34A0;
+  --lav:#E9E1FA; --orange:#FF8A3D; --sun:#FFC93C; --mint:#CDEBDA; --mint-d:#2F7D5B; --peach:#FFDCC4; --pink:#FFD9E2;
+  --radius:28px; --serif:"Fraunces","Iowan Old Style",Georgia,serif; --sans:"Nunito","Avenir Next Rounded","Trebuchet MS",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+.eyebrow{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--purple);background:var(--lav);padding:6px 14px;border-radius:99px;margin-bottom:16px}
+.lead{font-size:1.15rem;color:var(--ink2);max-width:36em}
+.section{padding:clamp(56px,9vw,104px) 0}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-head .lead{margin-top:14px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,247,234,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(43,33,64,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:800;font-size:1.3rem}
+.brand img{width:38px;height:38px;border-radius:10px;box-shadow:0 2px 8px rgba(107,75,194,.3)}
+.links{display:flex;gap:30px;font-weight:700}
+.links a{text-decoration:none;color:var(--ink2)}
+.links a:hover{color:var(--purple)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;border-radius:99px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sm{background:var(--purple);color:#fff;padding:10px 20px;font-size:.95rem}
+.btn-sm:hover{background:var(--purple-d)}
+
+/* hero */
+.hero{position:relative;padding:clamp(36px,6vw,72px) 0 clamp(56px,8vw,96px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6.2vw,4.7rem);margin:6px 0 22px}
+.hero h1 em{font-style:italic;color:var(--purple);font-weight:600}
+.hero .lead{font-size:1.22rem}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:30px 0 18px}
+.appstore{display:inline-flex;align-items:center;gap:12px;background:#15101F;color:#fff;text-decoration:none;padding:11px 24px 11px 18px;border-radius:16px;box-shadow:0 10px 24px rgba(43,33,64,.25);transition:transform .15s,box-shadow .15s}
+.appstore:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(43,33,64,.3)}
+.appstore svg{width:30px;height:30px;fill:#fff;flex:none}
+.appstore small{display:block;font-size:.72rem;font-weight:600;opacity:.85;line-height:1.1}
+.appstore b{display:block;font-size:1.35rem;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+.soon{font-size:.9rem;color:var(--ink2);font-weight:600;max-width:15em;line-height:1.35}
+.soon i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--orange);margin-right:6px;box-shadow:0 0 0 4px rgba(255,138,61,.22)}
+.trust{font-weight:800;color:var(--ink2);font-size:.95rem}
+.hero-art{position:relative;height:620px}
+.blob{position:absolute;border-radius:50%;z-index:0}
+.b1{width:440px;height:440px;background:var(--sun);right:30px;top:60px;opacity:.55}
+.b2{width:250px;height:250px;background:var(--lav);left:0;bottom:20px}
+.b3{width:120px;height:120px;background:var(--pink);right:0;top:0}
+.star{position:absolute;color:var(--orange);font-size:2rem;z-index:3;animation:tw 3s ease-in-out infinite}
+.star.s2{color:var(--purple);font-size:1.4rem;animation-delay:1s}
+.star.s3{color:var(--sun);font-size:2.4rem;animation-delay:2s}
+@keyframes tw{50%{transform:scale(1.25) rotate(12deg)}}
+.phone{position:relative;border-radius:40px;background:#17121F;padding:9px;box-shadow:0 30px 60px -18px rgba(43,33,64,.45),0 0 0 2px #2d2540 inset;aspect-ratio:660/1434}
+.phone img{width:100%;height:100%;border-radius:32px;object-fit:cover}
+.hero-art .phone{position:absolute;z-index:2;width:262px}
+.hero-art .p1{left:50px;top:30px;transform:rotate(-5deg)}
+.hero-art .p2{right:20px;top:110px;transform:rotate(4deg);width:244px}
+.owl-badge{position:absolute;left:0;bottom:70px;z-index:4;background:#fff;border-radius:20px;padding:12px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px rgba(43,33,64,.2);font-weight:800;font-size:.9rem;transform:rotate(-3deg)}
+.owl-badge img{width:44px;height:44px;border-radius:12px}
+.owl-badge span{display:block;font-weight:600;color:var(--ink2);font-size:.78rem}
+
+/* islands */
+.islands{background:linear-gradient(#FFF7EA,#FFEFD8)}
+.island-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.island{border-radius:var(--radius);padding:30px 26px 0;display:flex;flex-direction:column;overflow:hidden;position:relative;min-height:600px}
+.island.phon{background:var(--lav)} .island.math{background:var(--mint)} .island.draw{background:var(--peach)}
+.tag{font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.island h3{font-size:2rem;margin:6px 0 10px}
+.island p{color:#463d5c;font-size:1rem}
+.island ul{list-style:none;margin:14px 0 24px;display:grid;gap:6px;font-weight:700;font-size:.95rem}
+.island li::before{content:"✓";color:var(--purple);margin-right:8px;font-weight:900}
+.island.math li::before{color:var(--mint-d)} .island.draw li::before{color:#D2601A}
+.island .phone{width:200px;margin:auto auto -60px;border-radius:32px;padding:7px}
+.island .phone img{border-radius:26px}
+
+/* peace */
+.peace .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:52px;align-items:center}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{background:#fff;border-radius:22px;padding:22px;box-shadow:0 6px 20px rgba(43,33,64,.06);border:1px solid rgba(43,33,64,.06)}
+.tile .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;margin-bottom:12px}
+.tile:nth-child(1) .ic{background:var(--pink)} .tile:nth-child(2) .ic{background:var(--mint)} .tile:nth-child(3) .ic{background:var(--lav)} .tile:nth-child(4) .ic{background:var(--peach)} .tile:nth-child(5) .ic{background:#FFF0B8}
+.tile h3{font-family:var(--sans);font-size:1.12rem;font-weight:800;letter-spacing:0;margin-bottom:4px}
+.tile p{font-size:.95rem;color:var(--ink2);line-height:1.45}
+.tile.wide{grid-column:1/-1;display:flex;gap:18px;align-items:center}
+.tile.wide .ic{margin:0;flex:none}
+.peace-art{display:flex;justify-content:center;position:relative}
+.peace-art .phone{width:270px;transform:rotate(3deg)}
+.peace-art::before{content:"";position:absolute;inset:8% 0 0;background:var(--lav);border-radius:50% 50% 40% 60%;z-index:-1}
+
+/* pricing */
+.pricing{background:var(--cream2)}
+.price-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;max-width:860px;margin-inline:auto;align-items:stretch}
+.card{background:#fff;border-radius:var(--radius);padding:34px 30px;box-shadow:0 8px 28px rgba(43,33,64,.08);display:flex;flex-direction:column;position:relative}
+.card h3{font-size:1.7rem}
+.card .price{font-family:var(--serif);font-size:2.6rem;font-weight:800;margin:14px 0 2px;letter-spacing:-.02em}
+.card .price small{font-family:var(--sans);font-size:1rem;font-weight:700;color:var(--ink2)}
+.card .sub{color:var(--ink2);font-weight:700;font-size:.95rem;min-height:1.5em}
+.card ul{list-style:none;margin:22px 0 26px;display:grid;gap:10px;font-weight:600}
+.card li{display:flex;gap:10px}
+.card li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--mint);color:var(--mint-d);font-size:.8rem;font-weight:900;display:grid;place-items:center;margin-top:2px}
+.card.plus{background:linear-gradient(160deg,#6B4BC2,#4F34A0);color:#fff;box-shadow:0 20px 44px rgba(79,52,160,.4)}
+.card.plus .sub,.card.plus .price small{color:rgba(255,255,255,.85)}
+.card.plus li::before{background:rgba(255,255,255,.2);color:#FFE27A}
+.ribbon{position:absolute;top:-14px;right:24px;background:var(--sun);color:var(--ink);font-weight:900;font-size:.8rem;padding:7px 14px;border-radius:99px;letter-spacing:.04em;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.plans{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}
+.plans div{flex:1 1 140px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.35);border-radius:16px;padding:12px 14px}
+.plans div.best{background:#fff;color:var(--ink);border-color:#fff}
+.plans b{display:block;white-space:nowrap;font-family:var(--serif);font-size:1.45rem;line-height:1.2}
+.plans span{font-size:.85rem;font-weight:700;opacity:.85}
+.plans .best span{color:var(--purple);opacity:1}
+.card .pbtn{margin-top:auto;justify-content:center;padding:14px 22px;border-radius:99px;font-weight:800;text-decoration:none;display:flex}
+.card .pbtn.light{background:var(--lav);color:var(--purple-d)}
+.card.plus .pbtn{background:var(--sun);color:var(--ink)}
+.fine{text-align:center;max-width:640px;margin:26px auto 0;font-size:.88rem;color:var(--ink2)}
+
+/* faq */
+.faq-list{max-width:760px;margin-inline:auto;display:grid;gap:12px}
+details{background:#fff;border-radius:20px;border:1px solid rgba(43,33,64,.08);box-shadow:0 4px 14px rgba(43,33,64,.04)}
+summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:800;font-size:1.08rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--lav);color:var(--purple);display:grid;place-items:center;font-size:1.4rem;font-weight:700;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 24px 22px;color:var(--ink2)}
+.faq-head{text-align:center;margin-inline:auto}
+
+/* final cta + footer */
+.final{padding:0 0 clamp(56px,8vw,96px)}
+.final-box{background:var(--purple);color:#fff;border-radius:36px;padding:clamp(34px,6vw,64px);display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;position:relative;overflow:hidden}
+.final-box img{width:130px;height:130px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.final-box h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.final-box p{opacity:.9;margin:10px 0 22px}
+.final-box .appstore{background:#fff;color:var(--ink)}
+.final-box .appstore svg{fill:var(--ink)}
+footer{border-top:1px solid rgba(43,33,64,.1);padding:34px 0 44px;color:var(--ink2);font-weight:600;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:700}
+footer a:hover{color:var(--purple);text-decoration:underline}
+
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;text-align:left}
+  .hero-art{height:560px;max-width:520px;margin-inline:auto;width:100%}
+  .island-grid{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+  .island{min-height:0}
+  .peace .wrap{grid-template-columns:1fr}
+  .peace-art{order:-1;margin-bottom:10px}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  .links{display:none}
+  .nav .wrap{height:62px}
+  .brand{font-size:1.15rem}
+  .price-grid{grid-template-columns:1fr}
+  .plans div{flex:1 1 130px;padding:12px}
+  .plans b{font-size:1.3rem}
+  .tiles{grid-template-columns:1fr}
+  .final-box{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .hero-art{height:440px}
+  .hero-art .phone{width:184px;border-radius:32px;padding:7px}
+  .hero-art .phone img{border-radius:26px}
+  .hero-art .p1{left:24px;top:24px}
+  .hero-art .p2{right:24px;top:84px;width:172px}
+  .b1{width:300px;height:300px;right:calc(50% - 150px)}
+  .b2{width:150px;height:150px}
+  .owl-badge{display:none}
+  .island .phone{width:210px}
+  .peace-art .phone{width:230px}
+  .cta-row{flex-direction:column;align-items:flex-start}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Tootlehoot home"><img src="assets/icon-512.png" alt="" width="38" height="38">Tootlehoot</a>
+    <nav class="links" aria-label="Main"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+    <a class="btn btn-sm" href="https://apps.apple.com/app/id6837926262" rel="noopener">Download</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Phonics, math &amp; drawing play</span>
+      <h1>Screen time kids love. <em>Learning parents trust.</em></h1>
+      <p class="lead">Phonics, math, and drawing play designed for curious minds ages 4–12 — with zero ads and zero data tracking.</p>
+      <div class="cta-row">
+        <a class="appstore " href="https://apps.apple.com/app/id6837926262" rel="noopener" aria-label="Download Tootlehoot on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.46 2.22-1.2 3.02-.8.86-2.1 1.52-3.16 1.43-.13-1.1.41-2.25 1.15-3.01.82-.86 2.2-1.5 3.21-1.44zM20.9 17.1c-.55 1.27-.82 1.84-1.52 2.96-.99 1.57-2.38 3.52-4.1 3.53-1.53.02-1.93-1-4.01-.99-2.08.01-2.52 1.01-4.05.99-1.72-.02-3.04-1.78-4.03-3.35C-.5 15.9-.8 10.7 1.08 8.1c1.34-1.85 3.45-2.93 5.44-2.93 2.02 0 3.3 1.11 4.97 1.11 1.62 0 2.6-1.11 4.95-1.11 1.77 0 3.65.96 4.99 2.62-4.39 2.4-3.68 8.67.47 9.31z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+        <span class="soon"><i></i>In final App Store review — goes live on approval.</span>
+      </div>
+      <p class="trust">Free to start · iPhone &amp; iPad · Ages 4–12</p>
+    </div>
+    <div class="hero-art" aria-label="Tootlehoot app screenshots">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <span class="star" style="left:6%;top:6%">✦</span><span class="star s2" style="right:4%;top:46%">✦</span><span class="star s3" style="left:44%;bottom:0">✦</span>
+      <div class="phone p1"><img src="assets/shot-home-islands.jpg" alt="Tootlehoot learning map with the owl guide on Phonics Island" width="660" height="1434" fetchpriority="high"></div>
+      <div class="phone p2"><img src="assets/shot-drawing.jpg" alt="Drawing a happy face in Magic Canvas" width="660" height="1434"></div>
+      <div class="owl-badge"><img src="assets/icon-512.png" alt=""><div>Meet the owl guide<span>Cheers every little win</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section islands" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Three learning islands</span>
+      <h2>One calm app. Three islands of play.</h2>
+      <p class="lead">Short, friendly activities that build real skills — guided by a friendly owl and paced so children finish each session feeling proud, not overstimulated.</p>
+    </div>
+    <div class="island-grid">
+      <article class="island phon">
+        <span class="tag">Island 1</span><h3>Phonics Island</h3>
+        <p>Letters, sounds and first words. Children listen, match and read their way from rhymes to whole words.</p>
+        <ul><li>Letter sounds &amp; rhymes</li><li>Read-aloud word matching</li><li>“Hear again” audio support</li></ul>
+        <div class="phone"><img src="assets/shot-phonics.jpg" alt="Phonics Island: matching a picture to the word dog" loading="lazy" width="660" height="1434"></div>
+      </article>
+      <article class="island math">
+        <span class="tag">Island 2</span><h3>Math Jungle</h3>
+        <p>Counting, adding and number sense through story problems and visual puzzles — never flash-card drills.</p>
+        <ul><li>Counting &amp; adding stories</li><li>Visual, hands-on puzzles</li><li>Gentle steps that grow with your child</li></ul>
+        <div class="phone"><img src="assets/shot-math.jpg" alt="Math Jungle: a story problem adding 2 and 3 bananas" loading="lazy" width="660" height="1434"></div>
+      </article>
+      <article class="island draw">
+        <span class="tag">Island 3</span><h3>Magic Canvas</h3>
+        <p>Trace, paint and create. Drawing builds the fine motor skills and imagination that reading and writing grow from.</p>
+        <ul><li>Guided tracing &amp; free drawing</li><li>Brushes, stamps &amp; stickers</li><li>Drawings stay on your device</li></ul>
+        <div class="phone"><img src="assets/shot-drawing.jpg" alt="Magic Canvas: drawing and coloring tools" loading="lazy" width="660" height="1434"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section peace" id="parents">
+  <div class="wrap">
+    <div>
+      <div class="section-head">
+        <span class="eyebrow">For grown-ups</span>
+        <h2>Peace of mind, built in.</h2>
+        <p class="lead">No accounts, no ads, no surprises. A parent area shows what your child is learning — and keeps purchases in grown-up hands.</p>
+      </div>
+      <div class="tiles">
+        <div class="tile"><div class="ic">🚫</div><h3>Zero ads</h3><p>No banners, no pop-ups, no links that take a child out of the app.</p></div>
+        <div class="tile"><div class="ic">🔒</div><h3>Data not collected</h3><p>Profiles, progress and drawings stay on your device. No tracking or analytics.</p></div>
+        <div class="tile"><div class="ic">✋</div><h3>Parent Pattern Gate</h3><p>Prices, purchases and settings sit behind a grown-up pattern children can’t guess.</p></div>
+        <div class="tile"><div class="ic">👨‍👩‍👧</div><h3>Family Sharing</h3><p>Tootlehoot Plus can be shared with your family.</p></div>
+        <div class="tile wide"><div class="ic">🎁</div><div><h3>Free starter stages</h3><p>Start playing right away — free stages across all three islands, no sign-up and no credit card.</p></div></div>
+      </div>
+    </div>
+    <div class="peace-art"><div class="phone"><img src="assets/shot-parent.jpg" alt="The parent area showing learning progress and play time" loading="lazy" width="660" height="1434"></div></div>
+  </div>
+</section>
+
+<section class="section pricing" id="pricing">
+  <div class="wrap">
+    <div class="section-head faq-head">
+      <span class="eyebrow">Simple pricing</span>
+      <h2>Start free. Upgrade when you’re ready.</h2>
+    </div>
+    <div class="price-grid">
+      <div class="card">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <div class="sub">Free to download, free to keep</div>
+        <ul><li>Explore starter stages across all 3 islands</li><li>Zero ads, no data collected</li><li>No account or sign-up needed</li></ul>
+        <a class="pbtn light" href="https://apps.apple.com/app/id6837926262" rel="noopener">Download free</a>
+      </div>
+      <div class="card plus">
+        <span class="ribbon">BEST VALUE · SAVE 50%</span>
+        <h3>Tootlehoot Plus</h3>
+        <div class="plans">
+          <div class="best"><b>$29.99<small style="font-size:.9rem;font-family:var(--sans);font-weight:700"> /year</small></b><span>Save 50% vs monthly</span></div>
+          <div><b>$4.99<small style="font-size:.9rem;font-family:var(--sans);font-weight:700"> /month</small></b><span>Flexible</span></div>
+        </div>
+        <ul><li><span><strong>7-day free trial</strong> for new subscribers</span></li><li>Unlocks every stage on every island</li><li>Family Sharing included</li><li>Cancel anytime in your Apple Account</li></ul>
+        <a class="pbtn" href="https://apps.apple.com/app/id6837926262" rel="noopener">Start your free week</a>
+      </div>
+    </div>
+    <p class="fine">Subscriptions are billed through your Apple Account and renew automatically unless cancelled at least 24 hours before the period ends. Purchases happen only behind the Parent Pattern Gate.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head faq-head"><span class="eyebrow">Good to know</span><h2>Questions, answered.</h2></div>
+    <div class="faq-list">
+      <details open><summary>What ages is Tootlehoot for?</summary><p>Tootlehoot is made for children ages 4–12. Activities start gently and grow with your child, so younger explorers and confident older kids both find the right challenge.</p></details>
+      <details><summary>Are there ads? What about privacy?</summary><p>There are no ads, no tracking and no analytics, and no sign-in for children or grown-ups. Tootlehoot doesn’t collect your data — progress and drawings stay on your device. Read the full <a href="https://hilighter07.github.io/tootlehoot-privacy/" rel="noopener"><u>Privacy Policy</u></a>.</p></details>
+      <details><summary>How does the free trial work?</summary><p>New Tootlehoot Plus subscribers get a 7-day free trial. You won’t be charged during the trial, and you can cancel any time in your Apple Account settings at least 24 hours before it ends. After the trial, Plus renews at $29.99/year or $4.99/month, depending on the plan you chose.</p></details>
+      <details><summary>Does Plus work with Family Sharing?</summary><p>Yes. Tootlehoot Plus includes Family Sharing, so one subscription can unlock every stage for the whole family.</p></details>
+      <details><summary>Which devices are supported?</summary><p>Tootlehoot runs on iPhone and iPad (iOS). It’s an iOS-only app for now.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="final-box">
+      <img src="assets/icon-512.png" alt="Tootlehoot owl app icon" loading="lazy" width="130" height="130">
+      <div>
+        <h2>Ready to play and learn?</h2>
+        <p>Phonics, math &amp; drawing play for ages 4–12. Free to start on iPhone &amp; iPad.</p>
+        <a class="appstore " href="https://apps.apple.com/app/id6837926262" rel="noopener" aria-label="Download Tootlehoot on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.46 2.22-1.2 3.02-.8.86-2.1 1.52-3.16 1.43-.13-1.1.41-2.25 1.15-3.01.82-.86 2.2-1.5 3.21-1.44zM20.9 17.1c-.55 1.27-.82 1.84-1.52 2.96-.99 1.57-2.38 3.52-4.1 3.53-1.53.02-1.93-1-4.01-.99-2.08.01-2.52 1.01-4.05.99-1.72-.02-3.04-1.78-4.03-3.35C-.5 15.9-.8 10.7 1.08 8.1c1.34-1.85 3.45-2.93 5.44-2.93 2.02 0 3.3 1.11 4.97 1.11 1.62 0 2.6-1.11 4.95-1.11 1.77 0 3.65.96 4.99 2.62-4.39 2.4-3.68 8.67.47 9.31z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Tootlehoot</span>
+    <nav aria-label="Footer"><a href="https://hilighter07.github.io/tootlehoot-privacy/" rel="noopener">Privacy Policy</a><a href="https://apps.apple.com/app/id6837926262" rel="noopener">App Store</a></nav>
+  </div>
+</footer>
+</body>
+</html>
