@@ -1,15 +1,26 @@
 <!doctype html><meta charset=utf-8><style>
-@font-face{font-family:F;src:url("assets/fonts/fraunces.woff2");font-weight:100 900}
+@font-face{font-family:F;src:url("../tpl/fonts/Fredoka.ttf");font-weight:300 700}
 @font-face{font-family:N;src:url("assets/fonts/nunito.woff2");font-weight:200 1000}
-body{margin:0;width:1200px;height:630px;background:#FFF7EA;position:relative;overflow:hidden;font-family:N}
-.b{position:absolute;border-radius:50%}
-.l{position:absolute;left:70px;top:90px;width:600px}
-.l img{width:110px;height:110px;border-radius:26px;box-shadow:0 8px 24px rgba(107,75,194,.35)}
-h1{font:700 68px/1.05 F;color:#2B2140;margin:26px 0 18px;letter-spacing:-1.5px}h1 em{color:#6B4BC2;font-weight:600}
-p{font-size:28px;font-weight:700;color:#5B5070;margin:0}
-.ph{position:absolute;width:250px;height:543px;border-radius:38px;background:#17121F;padding:9px;box-sizing:border-box;box-shadow:0 30px 50px -14px rgba(43,33,64,.45)}
-.ph img{width:100%;height:100%;border-radius:30px;object-fit:cover}
-</style><div class=b style="width:520px;height:520px;background:#FFC93C;opacity:.55;right:20px;top:60px"></div><div class=b style="width:240px;height:240px;background:#E9E1FA;right:380px;bottom:-60px"></div>
-<div class=l><img src="assets/icon-512.png"><h1>Screen time kids love. <em>Learning parents trust.</em></h1><p>Phonics, math &amp; drawing play · Ages 4–12</p></div>
-<div class=ph style="right:250px;top:80px;transform:rotate(-5deg)"><img src="assets/shot-home-islands.jpg"></div>
-<div class=ph style="right:40px;top:130px;transform:rotate(4deg)"><img src="assets/shot-drawing.jpg"></div>
+body{margin:0;width:1200px;height:630px;position:relative;overflow:hidden;font-family:F;background:radial-gradient(circle at 90% 5%,rgba(180,150,255,.75),transparent 45%),radial-gradient(circle at 0% 100%,#3B137A,transparent 60%),linear-gradient(150deg,#8B5CF6,#6D3BE0 55%,#5B2BC4)}
+.b{position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.brand{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:20px;color:#fff;font-weight:600;font-size:58px}
+.brand img{width:104px;height:104px;border-radius:26px;box-shadow:0 10px 26px rgba(30,0,90,.4)}
+h1{position:absolute;left:64px;top:196px;width:640px;margin:0;font-weight:600;font-size:66px;line-height:1.08;color:#fff;letter-spacing:-1px}
+h1 em{color:#FDE047;font-style:normal}
+p{position:absolute;left:66px;top:432px;margin:0;font-family:N;font-size:28px;font-weight:700;color:#EDE9FE}
+.chips{position:absolute;left:64px;top:512px;display:flex;gap:16px}
+.chips span{font-family:N;font-weight:800;font-size:24px;color:#fff;padding:12px 26px;border-radius:40px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.35)}
+.ph{position:absolute;width:262px;height:566px;border-radius:40px;background:#17121F;padding:9px;box-sizing:border-box;box-shadow:0 30px 50px -14px rgba(20,0,70,.6)}
+.ph img{width:100%;height:100%;border-radius:31px;object-fit:cover;object-position:top}
+.owl{position:absolute;left:640px;top:318px;height:310px;z-index:5;filter:drop-shadow(0 18px 22px rgba(20,0,70,.45))}
+.sp{position:absolute;color:#FDE047;font-size:34px}
+</style>
+<div class=b style="width:420px;height:420px;right:-120px;bottom:-160px"></div>
+<div class=b style="width:200px;height:200px;left:520px;top:-90px"></div>
+<div class=brand><img src="assets/icon-512.png">Tootlehoot</div>
+<h1>Screen time kids love. <em>Learning parents trust.</em></h1>
+<p>Phonics, math &amp; drawing play · Ages 4–12</p>
+<div class=chips><span>Zero ads</span><span>Data Not Collected</span></div>
+<div class=ph style="right:236px;top:64px;transform:rotate(-5deg)"><img src="assets/shot-home-islands.jpg"></div>
+<div class=ph style="right:20px;top:120px;transform:rotate(4deg)"><img src="assets/shot-drawing.jpg"></div>
+<img class=owl src="../tpl/assets/owl-brush.png">
